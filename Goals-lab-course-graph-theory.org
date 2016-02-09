@@ -1,4 +1,4 @@
-[[listOfRules]]
+[[https://docs.google.com/spreadsheets/d/1rJYiYLduuRjWOnuPDIgzf2vIxZE23PEGVxuaXGUv0hw/edit?usp=sharing]]
 
 * Questions of interest
 The goal of the lab course is to investigate set of rules (chemical reactions) and for "interesting" combinations answer the following questions:
