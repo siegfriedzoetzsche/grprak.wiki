@@ -13,13 +13,24 @@
 - etc. ... you get the idea, have a look at the column names
 
 * printAllRules.py
+** usage
 Add 
-#+begin_src
+#+begin_src python
 include(printAllRules.py)
 #+end_src
 to your run script.
 Your runscript (e.g. run.py) has to be in the same folder as the printAllRules.py and all the rules you got from prak10.bioinf...
 The printAllRules.py will include all the necessary rules and make them accessible as documented in the [[https://docs.google.com/spreadsheets/d/1rJYiYLduuRjWOnuPDIgzf2vIxZE23PEGVxuaXGUv0hw/edit?pref=2&pli=1#gid=1758940503][RULE_GUIDE]] under *rule names*.
+** misleading name
+Please note that the actual printing part is commented out.
+#+begin_src python
+# postSection("Input Rules")
+# for a in inputRules:
+#         a.print()
+#+end_src
+If you want to have all reactions in your summary.pdf you can
+- uncomment this passage or
+- use a similar passage in your run script.
 
 * Questions of interest
 The goal of the lab course is to investigate set of rules (chemical reactions) and for "interesting" combinations answer the following questions:
