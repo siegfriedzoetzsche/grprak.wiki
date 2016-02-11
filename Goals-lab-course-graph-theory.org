@@ -29,7 +29,7 @@ If you want to try reactions 4.5 and 1.1 for example you would do something like
 #+begin_src python
 strat = (
     >> addSubset(inputgraphs)
-    >> repeat[3](revive({4_5, 1_1}))
+    >> repeat[3](revive({r4_5, r1_1}))
 )
 #+end_src
 * SPREADSHEETS!!!
