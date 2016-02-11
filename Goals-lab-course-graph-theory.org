@@ -32,6 +32,10 @@ strat = (
     >> repeat[3](revive({r4_5, r1_1}))
 )
 #+end_src
+
+** Do I use *X* or *Cl* or *Br* or *I* in my rule?
+I would suggest *Cl* everywhere. *X* is bad because it can not be used in smiles notation.
+
 * SPREADSHEETS!!!
 ** [[https://docs.google.com/spreadsheets/d/1rJYiYLduuRjWOnuPDIgzf2vIxZE23PEGVxuaXGUv0hw/edit?pref=2&pli=1#gid=1758940503][RULE_GUIDE]]
 - Which *reaction* (identified by number) was written by which *group* (identified by number)?
