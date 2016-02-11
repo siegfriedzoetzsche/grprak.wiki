@@ -19,6 +19,8 @@ $ atril summary/summary.pdf &
 ** *MY RULE IS NOT IN THE summary.pdf! WHAT IS WRONG?*
 We do not really know but =mod= does not accept your rule.
 Please fix it.
+Also tell us about it, please.
+Come to PRAK05 or PRAK01.
 
 
 * SPREADSHEETS!!!
