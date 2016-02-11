@@ -5,7 +5,7 @@ Please get the updated, better named and all around fancier rules with:
 $ scp -r prak10.bioinf.uni-leipzig.de:~/Documents/corerules/ ./
 #+end_src
 
-In there your find a =demo.py=.
+In there you find a =demo.py=.
 Try a
 #+begin_src sh
 $ cd corerules
