@@ -22,7 +22,16 @@ Please fix it.
 Also tell us about it, please.
 Come to PRAK05 or PRAK01.
 
-
+** How do I use these rules?
+Alls reactions are referred to by their respective reaction numbers as given [[https://de.wikibooks.org/wiki/Reaktionsmechanismen_der_Organischen_Chemie][here]]. 
+Replace =.= with =_= .
+If you want to try reactions 4.5 and 1.1 for example you would do something like
+#+begin_src python
+strat = (
+    >> addSubset(inputgraphs)
+    >> repeat[3](revive({4_5, 1_1}))
+)
+#+end_src
 * SPREADSHEETS!!!
 ** [[https://docs.google.com/spreadsheets/d/1rJYiYLduuRjWOnuPDIgzf2vIxZE23PEGVxuaXGUv0hw/edit?pref=2&pli=1#gid=1758940503][RULE_GUIDE]]
 - Which *reaction* (identified by number) was written by which *group* (identified by number)?
