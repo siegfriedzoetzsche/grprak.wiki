@@ -13,7 +13,7 @@ The most important things to do in this file are to specify which rules you want
 #+begin_src python
         >> r2_2_1
 #+end_src
-line. *Be aware that you cannot combine rules and sets of rules!!* (see [[Shortcomings]] for a discussion of this.
+line. *Be aware that you cannot combine rules and sets of rules!!* (see [[https://github.com/siegfriedzoetzsche/grprak/wiki/documentation-run#shortcomings][Shortcomings]] for a discussion of this.
 ** molecules.py
 The molecules-file specifies which molecules are present in the chemical environment. It contains a list of the molecules the rules can be applied to, and should be as specific to the experiment as possible in order to not generate too many unnecessary graphs. Since mod uses the smile-notation ([[https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system]]), the molecules should be specified in this form. The molecules are organized as minimal molecules for specific reactions. If you are not interested in a reaction, just comment it out. If you want to use more complex molecules, include them via the smile-notation, preferably following the convention used in /molecules.py/
 ** includeAll.py
