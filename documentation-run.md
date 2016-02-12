@@ -4,7 +4,7 @@ This was our first attempt at creating a frame for running several rules compile
 * Usage
 In order to use this setup, you need the /demo_run.py/ as a run-file ($ mod -f demo_run.py), as well as /includeAll.py/ and /molecules.py/
 The easiest way to deal with this is to just do a
-#+begin_src sh
+#+begin_src shell
 scp grpraktikum@prak10.bioinf.uni-leipzig.de:~/Documents/corerules/* . 
 #+end_src
 in the folder you are in. You should have all the necessary files and not worry about dependencies.
