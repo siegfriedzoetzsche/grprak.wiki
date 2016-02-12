@@ -15,16 +15,18 @@ Please get the updated, better named and all around fancier rules with:
 $ scp -r prak10.bioinf.uni-leipzig.de:~/Documents/corerules/ ./
 #+end_src
 
-In there you find a =demo.py=.
+In there you find a =runAsSets.py=.
 Try a
 #+begin_src sh
 $ cd corerules
-$ mod -f demo_run.py
+$ mod -f runAsSets.py
 #+end_src
 and after that
 #+begin_src sh
 $ atril summary/summary.pdf &
 #+end_src
+
+For more detail on how to use runAsSets, see [[documentation runAsSets]]
 
 ** *MY RULE IS NOT IN THE summary.pdf! WHAT IS WRONG?*
 We do not really know but =mod= does not accept your rule.
