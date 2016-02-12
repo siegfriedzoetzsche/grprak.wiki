@@ -3,7 +3,11 @@ The idea behind changing the /run.py/ / /demo_run.py/ to /runAsSets.py/ was that
 As such, a list was created in the run-file that combines all rules into a list that can be executed in parallel.
 
 * Usage
-In order to use this setup, you need the /runAsSets.py/ as a run-file (#+begin_src sh $ mod -f runAsSets.py #+end_src), as well as /includeAllSets.py/ and /molecules.py/
+In order to use this setup, you need the /runAsSets.py/ as a run-file (
+#+begin_src sh
+$ mod -f runAsSets.py
+ #+end_src
+), as well as /includeAllSets.py/ and /molecules.py/
 The easiest way to deal with this is to just do a
 #+begin_src sh
 scp grpraktikum@prak10.bioinf.uni-leipzig.de:~/Documents/corerules/* . 
