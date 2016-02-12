@@ -2,6 +2,10 @@
 
 ** Do I use "X" or "Cl" or "Br" or "I" as label for halogens in my rule?
 I would suggest *Cl* everywhere. *X* is bad because it can not be used in smiles notation.
+At leaast =mod= does not like it:
+#+begin_src shell
+mod.mod_.InputError: Error in graph loading from smiles string, 'X'.
+#+end_src
 
 ** *GET THE NEW RULES*
 Please get the updated, better named and all around fancier rules with:
