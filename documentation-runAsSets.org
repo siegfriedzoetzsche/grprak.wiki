@@ -1,5 +1,5 @@
 * Idea
-The idea behind changing the run.py / demo_run.py to runAsSets.py was that in the old setup one couldn't combine compunded rules with 'simple' rules (i.e. rules that were not parted out to several files). The solution to this problem was to make *all* rules consist of sets. 
+The idea behind changing the /run.py/ / /demo_run.py/ to /runAsSets.py/ was that in the old setup one couldn't combine compunded rules with 'simple' rules (i.e. rules that were not parted out to several files). The solution to this problem was to make *all* rules consist of sets. 
 As such, a list was created in the run-file that combines all rules into a list that can be executed in parallel.
 
 * Usage
