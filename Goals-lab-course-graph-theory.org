@@ -3,7 +3,7 @@
 The lab course has the following [[goals]]
 
 ** Documents
-
+Please use the following documents to document your insights and what problems you are working on
 *** [[https://docs.google.com/spreadsheets/d/1rJYiYLduuRjWOnuPDIgzf2vIxZE23PEGVxuaXGUv0hw/edit?pref=2&pli=1#gid=1758940503][RULE_GUIDE]]
 - Which *reaction* (identified by number) was written by which *group* (identified by number)?
 - If something does not work: go to this group to complain.
