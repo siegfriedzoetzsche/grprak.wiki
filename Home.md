@@ -1,1 +1,1 @@
-[[Notes on the presentation]]
+Since [[Goals lab course graph theory]] has taken over all content, please refer there for any information
