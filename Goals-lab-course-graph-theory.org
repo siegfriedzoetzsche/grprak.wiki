@@ -1,3 +1,5 @@
+The repo with the latest version can be found [[https://github.com/siegfriedzoetzsche/graphs-last-day][here]]
+
 *Quicknav*
 - [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#presentation][presentation]]
 - [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#setup][setup]]
