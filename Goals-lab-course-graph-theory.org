@@ -21,6 +21,7 @@ Please use the following documents to document your insights and what problems y
 ** Instructions
 For instructions on how to use the program / setups see [[documentation runAsSets]] and [[documentation run]]
 
+If you are interested in the old description, see here (*WARNING: can be deprecated (duh!)*)
 *** printAllRules.py
 **** usage
 Add 
