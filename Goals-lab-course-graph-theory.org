@@ -3,7 +3,7 @@
 - [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#setup][setup]]
 - [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#documents][documents]]
 - [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#instructions][instructions]]
-- [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#faq][faq]]
+- [[FAQ]]
 
 * Presentation
 For information on the presentation see [[Notes on the presentation]] (approved by Peter)
