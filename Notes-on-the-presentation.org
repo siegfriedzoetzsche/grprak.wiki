@@ -22,5 +22,5 @@
 Peter has seen some interesting facets that make him hopeful we can make something of that. If it's interesting, there is the chance to be refered to in paper!
 
 * Still ToDo
-Please fill in the [[https://docs.google.com/document/d/1gwP0ljPHGVtd0AXYImAXzFrFo-3pkWLySc1uI4FH0IY/edit?usp=sharing]] for feedback / fixes for the graph rewriting engine / mod.
+Please fill in [[https://docs.google.com/document/d/1gwP0ljPHGVtd0AXYImAXzFrFo-3pkWLySc1uI4FH0IY/edit?usp=sharing]] for feedback / fixes for the graph rewriting engine / mod.
 Don't put in feedback for the graphical interface. That one was supposed to be reported only via the questionare!
