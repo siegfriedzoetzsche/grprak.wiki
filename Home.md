@@ -1,1 +1,1 @@
-Welcome to the grprak wiki!
+[[Notes on the presentation]]
