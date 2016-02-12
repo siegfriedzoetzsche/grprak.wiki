@@ -16,8 +16,8 @@ If you want to use a specific strategy, it might be better to use the old versio
 ** molecules.py
 The molecules-file specifies which molecules are present in the chemical environment. It contains a list of the molecules the rules can be applied to, and should be as specific to the experiment as possible in order to not generate too many unnecessary graphs. Since mod uses the smile-notation ([[https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system]]), the molecules should be specified in this form. The molecules are organized as minimal molecules for specific reactions. If you are not interested in a reaction, just comment it out. If you want to use more complex molecules, include them via the smile-notation, preferably following the convention used in /molecules.py/
 ** includeAllSets.py
-This file contains all rules that could be applied to the experiment. It imports these rules as sets (from the corresponding *_*_*.py or *_*_*_*.py files, which have to be present in the same folder (see above)).
+[[test]] This file contains all rules that could be applied to the experiment. It imports these rules as sets (from the corresponding *_*_*.py or *_*_*_*.py files, which have to be present in the same folder (see above)).
 You shouldn't have to touch the file. If you feel like you want to, please come to *PRAK04* or *PRAK05* to discuss why you feel like it. Maybe you've spot a mistake or something that can be improved
 
-* Shortcomings
+* <<test>>Shortcomings
 Since strategies specified in /includeAllSets.py/ are combined into a list within /runAsSets.py/, strategies other than including all in sets *might* not work in this setup. If you want to do this, you would have to try it out yourself, or come to talk to us at *PRAK04* or *PRAK05*
