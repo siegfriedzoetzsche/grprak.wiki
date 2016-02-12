@@ -1,8 +1,7 @@
 * Organisation 
 - Date and time: 22.02.2016 (02/22/2016 for our friends of US date format), 17:30 military time (5.30 p.m.)
 - Beer and pizza. We need volunteers to buy the beer! If wine is desired, somebody needs to bring it (keep it affordable)
-- If not absolutely necessary, please don't show any live demos. Preferred form: pdf or something else portable (LINUX COMPATIBLE!!)
-If you have something non-compatible bring your own (VGA-COMPATIBLE!!) laptop
+- If not absolutely necessary, please don't show any live demos. Preferred form: pdf or something else portable (LINUX COMPATIBLE!!) If you have something non-compatible bring your own (VGA-COMPATIBLE!!) laptop
 
 
 * Presentation
