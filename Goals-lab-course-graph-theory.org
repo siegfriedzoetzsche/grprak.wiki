@@ -1,4 +1,6 @@
-The repo with the latest version can be found [[https://github.com/siegfriedzoetzsche/graphs-last-day][here]]
+* The repo with the latest version can be found [[https://github.com/siegfriedzoetzsche/graphs-last-day][here]]
+* Forgot your USB named *BIOINF LIVE* in the lab? Contact me at 
+che07bcj @ studserv.uni-leipzig.de
 
 *Quicknav*
 - [[https://github.com/siegfriedzoetzsche/grprak/wiki/Goals-lab-course-graph-theory#presentation][presentation]]
